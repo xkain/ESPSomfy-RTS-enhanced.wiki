@@ -1,5 +1,3 @@
-[← Sommaire](home.md)
-
 
 ## Le RTS est un protocole sans retour
 
@@ -8,23 +6,23 @@ ESPSomfy-RTS à partir des durées de course configurées.
 
 Une position peut donc dériver, en particulier après une coupure de courant ou une
 manœuvre au bouton mural non captée par la radio.
-[`set_current_position`](Services.md#set_current_position) sert exactement à ça :
+[`set_current_position`](/xkain/ESPSomfy-RTS-enhanced/wiki/Services#set_current_position) sert exactement à ça :
 remettre en accord la position calculée et la position réelle, sans faire bouger le
 moteur.
 
 ## `My` n'est pas « aller à MY » en toutes circonstances
 
 À l'arrêt, oui. En mouvement, la commande arrête l'équipement sur place — c'est le
-comportement natif d'une télécommande Somfy. Teste l'état avant d'envoyer la commande
+comportement natif d'une télécommande Somfy. Testez l'état avant d'envoyer la commande
 dans une automatisation. Voir
-[le cas particulier de `My`](Services.md#le-cas-particulier-de-my).
+[le cas particulier de `My`](/xkain/ESPSomfy-RTS-enhanced/wiki/Services#le-cas-particulier-de-my).
 
 ## Aucun service ne permet de définir la position MY
 
 L'intégration sait la lire (`my_pos`) et l'atteindre (`send_command: My`), pas l'écrire.
 
-Pour la modifier, il faut passer par l'interface web d'ESPSomfy-RTS, ou par MQTT si tu
-l'as activé :
+Pour la modifier, il faut passer par l'interface web d'ESPSomfy-RTS, ou par MQTT s'il est
+activé :
 
 ```yaml
 action: mqtt.publish
@@ -49,7 +47,7 @@ est alors perdue, et avec elle son avantage.
 ## `repeat` a un coût
 
 Chaque répétition est une trame de plus dans l'air. Augmenter `repeat` aide sur un
-équipement éloigné, mais monopolise la radio d'autant. Reste dans les valeurs basses sauf
+équipement éloigné, mais monopolise la radio d'autant. Restez dans les valeurs basses sauf
 raison précise.
 
 ## La convention de position s'inverse selon l'attribut
@@ -57,20 +55,15 @@ raison précise.
 `current_position` suit la convention Home Assistant (0 = fermé), `target`, `my_pos`,
 `tilt_target` et `my_tilt_pos` suivent celle d'ESPSomfy-RTS (0 = ouvert). C'est la source
 d'erreur la plus courante dans les templates — voir
-[Attributs en template](attributs.md#convention-de-position).
+[Attributs en template](/xkain/ESPSomfy-RTS-enhanced/wiki/attributs#convention-de-position).
 
 ## Les attributs arrivent après l'entité
 
 Un template exécuté dans la seconde qui suit le démarrage de Home Assistant peut recevoir
-`None` là où il attend une position. Prévois toujours une valeur de repli.
+`None` là où il attend une position. Prévoyez toujours une valeur de repli.
 
 ## `Prog` déclenche le mode appairage
 
 À réserver strictement à l'association d'une télécommande. Une association involontaire
 se défait mal, et un `Prog` envoyé en boucle par une automatisation mal écrite peut
-désorganiser plusieurs moteurs à portée, à utiliser avec une extrème prudence 
-
----
-
-| [← Recettes d'automatisation](automatisations.md) | [Sommaire](home.md) |
-|---|---|
+désorganiser plusieurs moteurs à portée. À utiliser avec une extrême prudence.
