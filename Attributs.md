@@ -1,5 +1,3 @@
-# Attributs exploitables en template
-
 Les entités `cover` des équipements portent des attributs supplémentaires, utilisables
 dans les conditions, les templates et les cartes du tableau de bord.
 
