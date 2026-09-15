@@ -1,12 +1,12 @@
 <img src="https://github.com/xkain/ESPSomfy-RTS/blob/main/images/banniereESPSomfy-RTS-enhanced.png" alt="ESPSomfy-RTS-HA Banner" width="100%">
-
+<br>
 <p align="center"><b>Documentation des services, entités, attributs et événements exposés par l'intégration dans Home Assistant</b></p>
 <br>
 <br>
-<br>
+
 
 Cette documentation décrit l'intégration telle qu'elle accompagne le firmware
-[ESPSomfy-RTS](/xkain/ESPSomfy-RTS/)
+[ESPSomfy-RTS](/xkain/ESPSomfy-RTS/).
 
 Le domaine de l'intégration est `espsomfy_rts_enhanced`. Tous les services décrits ici
 s'appellent donc sous la forme `espsomfy_rts_enhanced.<service>`.
