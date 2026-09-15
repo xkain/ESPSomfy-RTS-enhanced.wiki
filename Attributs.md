@@ -1,5 +1,3 @@
-[← Sommaire](home.md)
-
 # Attributs exploitables en template
 
 Les entités `cover` des équipements portent des attributs supplémentaires, utilisables
@@ -133,7 +131,7 @@ la première trame d'état reçue.
 
 ESPSomfy-RTS émet l'état complet de tous les équipements dès qu'un client se connecte,
 donc l'attente se compte en secondes après un redémarrage de Home Assistant — mais un
-template exécuté dans cette fenêtre reçoit `None`. Prévois toujours une valeur de repli.
+template exécuté dans cette fenêtre reçoit `None`. Prévoyez toujours une valeur de repli.
 
 ## Attributs de commande
 
@@ -141,11 +139,6 @@ template exécuté dans cette fenêtre reçoit `None`. Prévois toujours une val
 RTS observée** sur l'équipement, quelle qu'en soit l'origine — Home Assistant, interface
 web d'ESPSomfy-RTS, MQTT, planificateur, ou télécommande physique captée en radio.
 
-Ils sont pratiques pour une carte d'état, mais pour **réagir** à une commande, préfère le
+Ils sont pratiques pour une carte d'état, mais pour **réagir** à une commande, préférez le
 bus d'événements : il porte les mêmes informations et se déclenche à coup sûr, y compris
-quand deux commandes identiques se suivent. Voir [Événements](evenements.md).
-
----
-
-| [← Diagnostics](diagnostics.md) | [Sommaire](home.md) | [Événements →](evenements.md) |
-|---|---|---|
+quand deux commandes identiques se suivent. Voir [Événements](/xkain/ESPSomfy-RTS-enhanced/wiki/evenements).
