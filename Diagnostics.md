@@ -1,5 +1,3 @@
-# Diagnostics
-
 L'intégration expose douze capteurs de diagnostic sur l'appareil ESPSomfy-RTS : identité,
 réseau et mémoire. Ils portent tous la catégorie **Diagnostic**, et se trouvent donc dans
 le bloc « Diagnostic » de la fiche de l'appareil, pas dans les commandes.
