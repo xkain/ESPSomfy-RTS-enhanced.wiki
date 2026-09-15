@@ -1,5 +1,3 @@
-[← Sommaire](home.md)
-
 # Diagnostics
 
 L'intégration expose douze capteurs de diagnostic sur l'appareil ESPSomfy-RTS : identité,
@@ -40,7 +38,7 @@ pris au moment où l'intégration se configure. Aucun événement ne les met à 
 
 Conséquence concrète : si l'appareil change d'adresse IP, le capteur **Adresse IP**
 continue d'afficher l'ancienne jusqu'au rechargement de l'intégration ou au redémarrage
-de Home Assistant. Ne t'en sers pas comme source de vérité pour détecter un changement
+de Home Assistant. Ne vous en servez pas comme source de vérité pour détecter un changement
 d'adresse.
 
 ---
@@ -107,7 +105,7 @@ C'est volontaire : sans ce filtre, ces capteurs écriraient plusieurs fois par s
 dans la base de données de Home Assistant, pour un signal qui ne dit rien de plus.
 
 La conséquence à connaître : ces capteurs **retardent** de quelques dizaines de secondes,
-et une valeur isolée est écrasée par la médiane. Ne les utilise pas pour détecter un
+et une valeur isolée est écrasée par la médiane. Ne les utilisez pas pour détecter un
 événement bref.
 
 ---
@@ -135,7 +133,7 @@ plus fiable de savoir si l'appareil répond encore :
 ```
 
 Les identifiants réels dépendent du nom donné à l'appareil et de la langue de Home
-Assistant : relève-les dans **Outils de développement → États** en filtrant sur `sensor.`.
+Assistant : relevez-les dans **Outils de développement → États** en filtrant sur `sensor.`.
 
 ### Mémoire libre en kilo-octets
 
@@ -184,7 +182,7 @@ actions:
         Mémoire libre : {{ states('sensor.<appareil>_memoire_libre') }} octets.
 ```
 
-Le seuil est à caler sur ton installation : relève la valeur au repos pendant quelques
+Le seuil est à caler sur votre installation : relevez la valeur au repos pendant quelques
 jours avant de choisir.
 
 ### Alerter sur un Wi-Fi qui se dégrade
@@ -242,7 +240,3 @@ template:
           {{ states('sensor.<appareil>_memoire_libre') | int(0) > 0 }}
 ```
 
----
-
-| [← Entités exposées](entites.md) | [Sommaire](home.md) | [Attributs en template →](attributs.md) |
-|---|---|---|
