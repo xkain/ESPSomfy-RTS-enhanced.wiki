@@ -1,6 +1,4 @@
-[← Accueil](wiki)
 
-# Services
 
 Tous les services de l'intégration, avec leurs paramètres et des exemples.
 
@@ -96,7 +94,7 @@ data:
 Ces deux services **ne font pas bouger le moteur**. Ils corrigent la position
 qu'ESPSomfy-RTS croit être la position courante. Utiles après une manœuvre manuelle, une
 coupure de courant, ou une désynchronisation constatée — voir
-[Pièges et limites](pieges-et-limites.md).
+[Pièges et limites](/xkain/ESPSomfy-RTS-enhanced/wiki/pieges-et-limites).
 
 ### `set_current_position`
 
@@ -239,7 +237,7 @@ data:
 > **`Favorite`** n'a de sens que pour les moteurs en trame 80 bits. Sur un moteur RTS
 > 56 bits classique, c'est `My` qu'il faut utiliser.
 
-> **`Prog`** déclenche le mode appairage du moteur. Ne l'utilise pas dans une
+> **`Prog`** déclenche le mode appairage du moteur. Ne l'utilisez pas dans une
 > automatisation périodique : une association involontaire est pénible à défaire.
 
 ### Le cas particulier de `My`
@@ -250,7 +248,7 @@ data:
 - équipement **en mouvement** → la commande l'arrête sur place.
 
 C'est le comportement natif d'une télécommande Somfy, pas une limite de l'intégration.
-Dans une automatisation, conditionne l'envoi :
+Dans une automatisation, conditionnez l'envoi :
 
 ```yaml
 conditions:
@@ -265,7 +263,7 @@ s'y trouve déjà. La position favorite se lit dans l'attribut `my_pos` :
 {{ state_attr('cover.salon', 'my_pos') }}
 ```
 
-Voir [Attributs en template](attributs.md) pour la convention de valeur et les cas
+Voir [Attributs en template](/xkain/ESPSomfy-RTS-enhanced/wiki/attributs) pour la convention de valeur et les cas
 particuliers.
 
 ---
@@ -295,7 +293,7 @@ data:
 
 Chaque répétition est une trame de plus dans l'air. Augmenter `repeat` aide sur un
 équipement éloigné ou dans un environnement radio chargé, mais monopolise la radio
-d'autant et retarde les commandes suivantes. Reste dans les valeurs basses sauf raison
+d'autant et retarde les commandes suivantes. Restez dans les valeurs basses sauf raison
 précise.
 
 Sans `repeat`, ESPSomfy-RTS applique la valeur configurée pour l'équipement.
@@ -306,22 +304,6 @@ Sans `repeat`, ESPSomfy-RTS applique la valeur configurée pour l'équipement.
 
 Ces deux services ciblent les entités `button` de l'appareil ESPSomfy-RTS, pas les
 équipements. Les entités correspondantes sont classées en catégorie « Configuration ».
-
----
-
-## L'entité de mise à jour
-
-En complément des deux services, l'entité `update` **Micrologiciel** permet de mettre à
-jour le firmware depuis l'interface de Home Assistant, avec les notes de version
-affichées avant installation.
-
-Le bouton d'installation ne s'active que si l'appareil confirme deux conditions : la
-recherche de mise à jour est activée dans ses réglages, et il dispose d'un accès
-Internet. Si le bouton reste grisé alors qu'une version plus récente existe, c'est l'un
-de ces deux points qu'il faut vérifier.
-
-L'option de sauvegarde proposée par Home Assistant au moment de l'installation déclenche
-la même sauvegarde que le service `backup`.
 
 ---
 
@@ -358,9 +340,21 @@ réglages généraux et réseau. C'est ce qui permet de reconstruire une install
 réappairer chaque moteur.
 
 Une sauvegarde périodique est un bon réflexe — voir la recette dans
-[Recettes d'automatisation](automatisations.md#sauvegarde-périodique-de-la-configuration).
+[Recettes d'automatisation](/xkain/ESPSomfy-RTS-enhanced/wiki/automatisations#sauvegarde-périodique-de-la-configuration).
 
 ---
 
-| [← Accueil](wiki) | [Exemples d'automatisation →](automatisations.md) |
-|---|---|
+## L'entité de mise à jour
+
+En complément des deux services, l'entité `update` **Micrologiciel** permet de mettre à
+jour le firmware depuis l'interface de Home Assistant, avec les notes de version
+affichées avant installation.
+
+Le bouton d'installation ne s'active que si l'appareil confirme deux conditions : la
+recherche de mise à jour est activée dans ses réglages, et il dispose d'un accès
+Internet. Si le bouton reste grisé alors qu'une version plus récente existe, c'est l'un
+de ces deux points qu'il faut vérifier.
+
+L'option de sauvegarde proposée par Home Assistant au moment de l'installation déclenche
+la même sauvegarde que le service `backup`.
+
