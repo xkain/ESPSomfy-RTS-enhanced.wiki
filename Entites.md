@@ -1,6 +1,3 @@
-[← Sommaire](home.md)
-
-# Entités exposées
 
 Chaque équipement et chaque groupe déclaré dans ESPSomfy-RTS devient un **appareil dédié**
 dans Home Assistant, rattaché par un lien `via_device` à l'appareil ESPSomfy-RTS. Celui-ci
@@ -43,14 +40,14 @@ ou les deux capteurs Ethernet selon le mode réseau, et les trois capteurs de m�
 
 Le détail de chacun — contenu, unité, cadence de rafraîchissement, lissage, et des
 exemples de lecture et d'alerte — est sur sa propre page :
-**[Diagnostics](diagnostics.md)**.
+**[Diagnostics](https://github.com/xkain/ESPSomfy-RTS-enhanced/wiki/diagnostics)**.
 
 ## Entités de groupe
 
 Un groupe est une entité `cover` d'un genre particulier : il agrège les entités de ses
 membres et envoie **une seule trame radio** pour l'ensemble. C'est plus rapide et plus
 fiable qu'une boucle sur chaque équipement, mais un groupe n'a ni position ni inclinaison
-propre — voir [Pièges et limites](pieges-et-limites.md).
+propre — voir [Pièges et limites](/xkain/ESPSomfy-RTS-enhanced/wiki/pieges-et-limites).
 
 L'attribut `entity_id` du groupe liste les entités des équipements qui le composent :
 
@@ -58,7 +55,3 @@ L'attribut `entity_id` du groupe liste les entités des équipements qui le comp
 {{ state_attr('cover.facade_sud', 'entity_id') }}
 ```
 
----
-
-| [← Sommaire](home.md) | [Diagnostics →](diagnostics.md) |
-|---|---|
