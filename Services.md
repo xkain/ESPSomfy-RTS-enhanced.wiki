@@ -1,4 +1,4 @@
-[← Sommaire](home.md)
+[← Accueil](wiki)
 
 # Services
 
@@ -362,5 +362,5 @@ Une sauvegarde périodique est un bon réflexe — voir la recette dans
 
 ---
 
-| [← Accueil](home.md) | [Exemples d'automatisation →](automatisations.md) |
+| [← Accueil](wiki) | [Exemples d'automatisation →](automatisations.md) |
 |---|---|
