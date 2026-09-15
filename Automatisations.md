@@ -1,6 +1,4 @@
-# Exemples d'automatisation
-
-_À adapter aux identifiants de vos entités._
+_Exemples d'automatisation à adapter aux identifiants de vos entités._
 
 ---
 
