@@ -1,5 +1,3 @@
-[← Sommaire](home.md)
-
 # Exemples d'automatisation
 
 Exemples complets, à adapter aux identifiants de vos entités.
@@ -244,8 +242,3 @@ actions:
 
 Les fichiers s'accumulent dans le répertoire de configuration de Home Assistant : pense à
 faire le ménage de temps en temps.
-
----
-
-| [← Services](Services.md) | [Sommaire](home.md) | [Pièges et limites →](pieges-et-limites.md) |
-|---|---|---|
