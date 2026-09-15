@@ -8,6 +8,7 @@
 Cette documentation décrit l'intégration telle qu'elle accompagne le firmware
 **ESPSomfy-RTS v2.5.9**.
 
+
 Le domaine de l'intégration est `espsomfy_rts_enhanced`. Tous les services décrits ici
 s'appellent donc sous la forme `espsomfy_rts_enhanced.<service>`.
 
@@ -24,7 +25,8 @@ protocole RTS sait faire et que le domaine `cover` ne couvre pas.
 
 | Page | Contenu |
 |---|---|
-| [Entités exposées](entites.md) | ce que l'intégration crée dans Home Assistant : équipements, groupes, capteurs, boutons, diagnostics |
+| [Entités exposées](entites.md) | ce que l'intégration crée dans Home Assistant : équipements, groupes, capteurs, boutons |
+| [Diagnostics](diagnostics.md) | les 12 capteurs de l'appareil : réseau, Wi-Fi, Ethernet, mémoire — contenu, cadence, alertes |
 | [Attributs en template](attributs.md) | lire une position, la position MY, la dernière commande — et la convention de position qui s'inverse |
 | [Événements](evenements.md) | le bus `espsomfy-rts_event`, sa charge utile, et comment réagir à une télécommande physique |
 
@@ -70,6 +72,13 @@ protocole RTS sait faire et que le domaine `cover` ne couvre pas.
 | dernière commande reçue | `{{ state_attr('cover.salon', 'last_cmd') }}` |
 | origine de cette commande | `{{ state_attr('cover.salon', 'cmd_source') }}` |
 | état (ouvert, fermé, en mouvement) | `{{ states('cover.salon') }}` |
+| adresse IP de l'appareil | `{{ states('sensor.<appareil>_adresse_ip') }}` |
+| canal Wi-Fi | `{{ states('sensor.<appareil>_canal_wi_fi') }}` |
+| mémoire libre | `{{ states('sensor.<appareil>_memoire_libre') }}` |
+
+Les valeurs de diagnostic sont des **entités** à part entière, pas des attributs : elles
+se lisent avec `states()`. Leurs identifiants dépendent du nom donné à l'appareil — voir
+[Diagnostics](diagnostics.md#lire-les-valeurs).
 
 Attention : `my_pos` et `target` sont livrés dans la convention ESPSomfy-RTS, l'inverse de
 `current_position`. Voir [Attributs en template](attributs.md#convention-de-position).
