@@ -1,6 +1,6 @@
 # Exemples d'automatisation
 
-Exemples complets, à adapter aux identifiants de vos entités.
+_À adapter aux identifiants de vos entités._
 
 ---
 
@@ -117,12 +117,14 @@ triggers:
     event_type: espsomfy-rts_event
     event_data:
       source: remote
-      command: My
-      source_address: 12345678
+      command: Down
+conditions:
+  - condition: template
+    value_template: "{{ trigger.event.data.entity_id == 'cover.salon' }}"
 actions:
   - action: light.turn_off
     target:
-      entity_id: light.salon
+      entity_id: light.lampadaire_salon
 ```
 
 Le filtre `source: remote` est important : sans lui, une commande envoyée par Home
@@ -168,6 +170,26 @@ actions:
     data:
       direction: Down
       step_size: 10
+```
+
+---
+
+## Alerter quand aucune position MY n'est enregistrée
+
+```yaml
+alias: Contrôle des positions favorites
+triggers:
+  - trigger: time
+    at: "12:00:00"
+conditions:
+  - condition: template
+    value_template: >
+      {{ state_attr('cover.salon', 'my_pos') | default(-1) | int == -1 }}
+actions:
+  - action: persistent_notification.create
+    data:
+      title: Position MY manquante
+      message: Le volet du salon n'a pas de position favorite enregistrée.
 ```
 
 ---
@@ -219,7 +241,7 @@ actions:
 ```
 
 Le `100 - my` remet `my_pos` à l'échelle de `current_position` — voir
-[Convention de position](attributs.md#convention-de-position).
+[Convention de position](/xkain/ESPSomfy-RTS-enhanced/wiki/attributs#convention-de-position).
 
 ---
 
@@ -240,5 +262,7 @@ actions:
       entity_id: button.espsomfy_rts_backup
 ```
 
-Les fichiers s'accumulent dans le répertoire de configuration de Home Assistant : pense à
+Les fichiers s'accumulent dans le répertoire de configuration de Home Assistant : pensez à
 faire le ménage de temps en temps.
+
+ 
