@@ -1,8 +1,5 @@
 [← Sommaire](home.md)
 
-# Pièges et limites
-
----
 
 ## Le RTS est un protocole sans retour
 
