@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Événements →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/events/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/events/)**
 
 L'intégration publie un événement sur le bus de Home Assistant à **chaque commande RTS
 observée**, y compris celles émises par une télécommande physique ou depuis l'interface

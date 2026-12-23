@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Diagnostics →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/diagnostics/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/diagnostics/)**
+
 L'intégration expose douze capteurs de diagnostic sur l'appareil ESPSomfy-RTS : identité,
 réseau et mémoire. Ils portent tous la catégorie **Diagnostic**, et se trouvent donc dans
 le bloc « Diagnostic » de la fiche de l'appareil, pas dans les commandes.

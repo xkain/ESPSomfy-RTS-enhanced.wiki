@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Pièges et limites →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/pitfalls-and-limits/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/pitfalls-and-limits/)**
 
 ## Le RTS est un protocole sans retour
 

@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Attributs en template →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/attributes/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/attributes/)**
+
 Les entités `cover` des équipements portent des attributs supplémentaires, utilisables
 dans les conditions, les templates et les cartes du tableau de bord.
 

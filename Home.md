@@ -1,9 +1,22 @@
-<img src="https://github.com/xkain/ESPSomfy-RTS/blob/main/images/banniereESPSomfy-RTS-enhanced.png" alt="ESPSomfy-RTS-HA Banner" width="100%">
+<img src="https://raw.githubusercontent.com/xkain/ESPSomfy-RTS-enhanced/main/images/banner.png" alt="ESPSomfy-RTS Enhanced — Home Assistant integration" width="100%">
 <br>
 <p align="center"><b>Documentation des services, entités, attributs et événements exposés par l'intégration dans Home Assistant</b></p>
 <br>
 <br>
 
+
+> [!IMPORTANT]
+> **La documentation a déménagé, et elle s'est bien enrichie !** Celle de l'intégration est désormais réunie avec celle du firmware sur le **[nouveau site de documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/)**
+>
+> **The documentation has moved, and it has grown!** The integration and the firmware are now documented together on the **[new documentation site →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/)**
+>
+> * **Bien démarrer :** [installer l'intégration et la connecter](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/installation/) à votre appareil.<br>**Getting started:** [install the integration and connect it](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/installation/) to your device.
+> * **Tout régler depuis Home Assistant :** le [panneau ESPSomfy RTS](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/panel/) et les [plannings](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/schedules/).<br>**Set everything up from Home Assistant:** the [ESPSomfy RTS panel](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/panel/) and [schedules](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/schedules/).
+> * **Garder l'esprit tranquille :** [sauvegardes et mises à jour](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/backups-and-updates/).<br>**Peace of mind:** [backups and updates](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/backups-and-updates/).
+> * **Automatiser :** des [recettes prêtes à adapter](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/automations/), les [services](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/services/) et les [télécommandes écoutées](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/listened-remotes/).<br>**Automate:** [recipes ready to adapt](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/automations/), [services](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/services/) and [listened remotes](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/listened-remotes/).
+> * **Plus agréable à lire :** recherche intégrée, thème clair ou sombre, en français et en anglais.<br>**Easier to read:** built-in search, light or dark theme, in French and English.
+>
+> Ce wiki n'est plus mis à jour et fermera à terme.<br>This wiki is no longer updated and will eventually close.
 
 Cette documentation décrit l'intégration telle qu'elle accompagne le firmware
 [ESPSomfy-RTS](/xkain/ESPSomfy-RTS/).

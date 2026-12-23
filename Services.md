@@ -1,4 +1,7 @@
-
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Services →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/services/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/services/)**
 
 Tous les services de l'intégration, avec leurs paramètres et des exemples.
 

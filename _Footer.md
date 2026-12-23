@@ -1,0 +1,1 @@
+**Ce wiki n'est plus mis à jour et fermera à terme.** La documentation à jour est sur le [nouveau site](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/).

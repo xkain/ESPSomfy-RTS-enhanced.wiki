@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Entités exposées →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/entities/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/entities/)**
 
 Chaque équipement et chaque groupe déclaré dans ESPSomfy-RTS devient un **appareil dédié**
 dans Home Assistant, rattaché par un lien `via_device` à l'appareil ESPSomfy-RTS. Celui-ci
